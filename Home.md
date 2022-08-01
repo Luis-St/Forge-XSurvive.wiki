@@ -1,1 +1,1 @@
-Welcome to the Forge-XSurvive wiki!
+Welcome to the XSurvive wiki
