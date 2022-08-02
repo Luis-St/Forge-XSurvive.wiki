@@ -6,10 +6,10 @@ If the player has the frost effect the vanilla frost overlay (from powder snow) 
 
 ### Applied on Entity
 If the frost effect is applied on a freeze affected Entity, the Entity is hurt by the freeze damage every 1.5 seconds.\
-The damage amount is calculated as follows:\
+The damage amount is calculated as follows:
 > (amplifier + 1) * 2
 
-The following Entities are affected by the frost effect:\
+The following Entities are affected by the frost effect:
 > Magma Cube, Ghast, Blaze and Strider
 
 # Potions
