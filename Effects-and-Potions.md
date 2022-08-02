@@ -13,8 +13,32 @@ The following Entities are affected by the frost effect:
 > Magma Cube, Ghast, Blaze and Strider
 
 # Potions
-## Frost potion
+## Frost Potion
+### Frost Potion
+Brewable in the vanilla Brewing Stand by using a snowball as input.
 
+### Long Frost Potion
+Brewable in the vanilla Brewing Stand by extending the Frost Potion with Redstone Dust.
 
-## Wither potion
-## Haste potion
+### Strong Frost Potion
+Brewable in the Vanilla Brewing Stand by amplify the Frost Potion with Redstone Dust.
+
+## Wither Potion
+### Wither Potion
+Brewable in the vanilla Brewing Stand by using a wither rose as input.
+
+### Long Wither Potion
+Brewable in the vanilla Brewing Stand by extending the Wither Potion with Redstone Dust.
+
+### Strong Wither Potion
+Brewable in the Vanilla Brewing Stand by amplify the Wither Potion with Redstone Dust.
+
+## Haste Potion
+### Haste Potion
+Brewable in the vanilla Brewing Stand by using a iron pickaxe as input.
+
+### Long Haste Potion
+Brewable in the vanilla Brewing Stand by extending the Haste Potion with Redstone Dust.
+
+### Strong Haste Potion
+Brewable in the Vanilla Brewing Stand by amplify the Haste Potion with Redstone Dust.
