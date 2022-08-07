@@ -157,7 +157,9 @@ Not compatible with: Fire Protection, Feather Falling, Blast Protection, Project
 Tradeable: false\
 Discoverable: false\
 Treasure: true\
-Golden book level: 5
+Golden book level: 5\
+Upgradeable: true\
+Upgrade level: 4
 ### Usage
 When a Entity is wearing an Elytra with this Enchantment\
 and the Entity takes void damage, the Damage will be reduced and calculated as follows:\
