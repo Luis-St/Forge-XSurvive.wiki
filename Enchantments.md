@@ -33,7 +33,8 @@ Discoverable: true\
 Golden book level: 3
 ### Usage
 When an Entity is hit by an Item with this Enchantment, the hit Entity gets the Forst Effect,\
-the duration of the Effect is calculated as follows: `100 * enchantmentLevel`
+the duration of the Effect is calculated as follows:\
+`100 * frostAspectLevel`
 ## Poison Aspect
 ### Properties
 Max level: 2\
@@ -44,7 +45,8 @@ Discoverable: true\
 Golden book level: 3
 ### Usage
 When an Entity is hit by an Item with this Enchantment, the hit Entity gets the Potion Effect,\
-the duration of the Effect is calculated as follows: `100 * enchantmentLevel`
+the duration of the Effect is calculated as follows:\
+`100 * poisonAspectLevel`
 ## Experience
 ### Properties
 Max level: 4\
@@ -83,7 +85,8 @@ Treasure: true\
 Golden book level: 2
 ### Usage
 If an Item has this Enchantment the Item will be damaged every 5 seconds,\
-the damage is calculated as follows: `breakingCurseLevel * 2`
+the damage is calculated as follows:\
+`breakingCurseLevel * 2`
 ## Curse of Harming
 ### Properties
 Max level: 1\
@@ -96,7 +99,8 @@ Golden book level: 2
 ### Usage
 When a Entity is hit by an Item with this Enchantment,\
 the damage from the hit Entity is reflected back to the attacker.\
-The reflected damage is calculated as follows: `(amount / 2) * harmingCurseLevel`
+The reflected damage is calculated as follows:\
+`(amount / 2) * harmingCurseLevel`
 ## Void Walker
 ### Properties
 Max level: 1\
