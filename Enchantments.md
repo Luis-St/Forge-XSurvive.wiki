@@ -168,4 +168,4 @@ Golden book level: 6
 When an Entity destroys a Log Block in a Tree by an Item with this Enchantment,\
 the tree will be automatically felled up to a specific height.\
 The felled height will be calculated as follows:\
-`harvestingLevel * 4 + (harvestingLevel / 2)`\
+`harvestingLevel * 4 + (harvestingLevel / 2)`
