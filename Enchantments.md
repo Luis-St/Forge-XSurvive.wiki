@@ -2,7 +2,7 @@
 ## Multi Drop
 ### Properties
 Max level: 1\
-Enchantable items: Tools\
+Enchantable items: all Tools\
 Tradeable: false\
 Discoverable: false\
 Treasure: true\
@@ -21,8 +21,9 @@ Tradeable: true\
 Discoverable: true\
 Golden book level: 6
 ### Usage
-When an Entity is hit by an Item with this Enchantment,\
-the damage will be multiplied by 2.5.
+When an End Entity is hit by an Item with this Enchantment,\
+the damage will be multiplied by 2.5.\
+End Entities: Ender Man, Endermite and Shulker
 ## Frost Aspect
 ### Properties
 Max level: 2\
@@ -50,7 +51,7 @@ the duration of the Effect is calculated as follows:\
 ## Experience
 ### Properties
 Max level: 4\
-Enchantable items: Sword, Bow, Crossbow, Tools\
+Enchantable items: Sword, Bow, Crossbow, all Tools\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 5
@@ -65,7 +66,7 @@ the experience dropped by the Entity will be modified as follows: \
 ## Smelting
 ### Properties
 Max level: 1\
-Enchantable items: Tools\
+Enchantable items: all Tools\
 Not compatible with: Silk Touch, Fortune, Blasting\
 Tradeable: false\
 Discoverable: true\
@@ -77,7 +78,7 @@ the Block drops it's furnace smelting result.
 ## Curse of Breaking
 ### Properties
 Max level: 1\
-Enchantable items: Sword, Shield, Bow, Crossbow, Tools, Armor + Elytra + Elytra Chestplate\
+Enchantable items: Sword, Shield, Bow, Crossbow, all Tools, all Armor pieces, Elytra, Elytra Chestplate\
 Curse: true\
 Tradeable: true\
 Discoverable: true\
@@ -116,7 +117,7 @@ If a player is sneaking while flying the he will slowly float down.
 ## Growth
 ### Properties
 Max level: 5\
-Enchantable items: Armor + Elytra + Elytra\
+Enchantable items: all Armor pieces, Elytra Chestplate\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 6
@@ -126,7 +127,7 @@ the entities health will be increased by the sum enchantment levels of all armor
 ## Blasting
 ### Properties
 Max level: 4\
-Enchantable items: Tools\
+Enchantable items: all Tools\
 Not compatible with: Silk Touch, Smelting\
 Tradeable: true\
 Discoverable: true\
@@ -173,3 +174,37 @@ When an Entity destroys a Log Block in a Tree by an Item with this Enchantment,\
 the tree will be automatically felled up to a specific height.\
 The felled height will be calculated as follows:\
 `harvestingLevel * 4 + (harvestingLevel / 2)`
+# Vanilla Enchantment Modifications
+## Punch
+### Modified Properties
+Max level: 3
+## Protection
+### Modified Properties
+Enchantable items: all Armor pieces, Elytra, Elytra Chestplate
+## Fire Protection
+### Modified Properties
+Enchantable items: all Armor pieces, Elytra, Elytra Chestplate
+## Blast Protection
+### Modified Properties
+Enchantable items: all Armor pieces, Elytra, Elytra Chestplate
+## Projectile Protection
+### Modified Properties
+Enchantable items: all Armor pieces, Elytra, Elytra Chestplate
+## Quick Charge
+### Modified Properties
+Max level: 3
+## Thorns
+### Modified Properties
+Max level: 4
+### Modified Usage
+The damage of the Thorns Enchantment is increased,\
+the damage is now calculated based on all armor pieces with the Thorns Enchantment.\
+The damage is calculated as follows:\
+`(0.2 * pieceThornsLevel) * armorThornsLevel`
+## Impaling
+### Modified Properties
+Enchantable items:
+### Modified Usage
+When an Water Entity is hit by an Item with this Enchantment,\
+the damage will be multiplied by 2.5.\
+Water Entities: All fish types, Squid, Glow Squid, Guardian, Elder Guardian and Drowned and Turtle
