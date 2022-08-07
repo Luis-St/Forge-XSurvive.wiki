@@ -1,195 +1,171 @@
-**Work in progress**
-
 # Enchantments
-## Multi Drop Enchantment
+## Multi Drop
 ### Properties
-Max level: 1
-Golden level: 2
-Enchantable items: pickaxe, axe, shovel and hoe
-Discoverable: false
-Tradeable: false
-Upgradeable: true
-
+Max level: 1\
+Enchantable items: Tools\
+Tradeable: false\
+Discoverable: false\
+Treasure: true\
+Golden book level: 2\
+Upgradeable: true\
+Upgrade level: 1
 ### Usage
-
-
-## Ender Slayer Enchantment
+When a Block is destroyed by an Item with this Enchantment,\
+the Block's loot will be multiplied by the enchantment level.
+## Ender Slayer
 ### Properties
-Max level: 5
-Golden level: 6
-Enchantable item: sword
-Discoverable: true
-Tradeable: true
-Upgradeable: false
-
+Max level: 5\
+Enchantable items: Sword, Axe\
+Not compatible with: Sharpness, Smite, Bane of Arthropods\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 6
 ### Usage
-
-
-## Frost Aspect Enchantment
+When an Entity is hit by an Item with this Enchantment,\
+the damage will be multiplied by 2.5.
+## Frost Aspect
 ### Properties
-Max level: 2
-Golden level: 3
-Enchantable item: sword
-Discoverable: 
-Tradeable: 
-Upgradeable: false
-
+Max level: 2\
+Enchantable items: Sword\
+Not compatible with: Fire Aspect, Thunderbolt\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 3
 ### Usage
-
-## Posion Aspect Enchantment
+When an Entity is hit by an Item with this Enchantment, the hit Entity gets the Forst Effect,\
+the duration of the Effect is calculated as follows: `100 * enchantmentLevel`
+## Poison Aspect
 ### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
+Max level: 2\
+Enchantable items: Sword\
+Not compatible with: Thunderbolt\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 3
 ### Usage
-
-## Experience Enchantment
+When an Entity is hit by an Item with this Enchantment, the hit Entity gets the Potion Effect,\
+the duration of the Effect is calculated as follows: `100 * enchantmentLevel`
+## Experience
 ### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
+Max level: 4\
+Enchantable items: Sword, Bow, Crossbow, Tools\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 5
 ### Usage
-
-## Smelting Enchantment
+When a Block is destroyed by an Item with this Enchantment,\
+the experience dropped by the Block will be modified as follows: \
+`(experience * ((experienceLevel + 1) * ((experienceLevel * 2) + fortuneLevel))) * (multiDropLevel + 1)`\
+\
+When an Entity is killed by an Item with this Enchantment,\
+the experience dropped by the Entity will be modified as follows: \
+`experience * ((experienceLevel + 1) * ((experienceLevel * 2) + lootingLevel))`
+## Smelting
 ### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
+Max level: 1\
+Enchantable items: Tools\
+Not compatible with: Silk Touch, Fortune, Blasting\
+Tradeable: false\
+Discoverable: true\
+Treasure: true\
+Golden book level: 2
 ### Usage
-
-## Void Walker Enchantment
-### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
-### Usage
-
-## Growth Enchantment
-### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
-### Usage
-
-## Blasting Enchantment
-### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
-### Usage
-
-## Thunderbolt Enchantment
-### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
-### Usage
-
-## Void Protection Enchantment
-### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
-### Usage
-
-## Harvesting Enchantment
-### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
-### Usage
-
-# Curse Enchantments
+When a Block is destroyed by an Item with this Enchantment,\
+the Block drops it's furnace smelting result.
 ## Curse of Breaking
 ### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
+Max level: 1\
+Enchantable items: Sword, Shield, Bow, Crossbow, Tools, Armor + Elytra + Elytra Chestplate\
+Curse: true\
+Tradeable: true\
+Discoverable: true\
+Treasure: true\
+Golden book level: 2
 ### Usage
-
+If an Item has this Enchantment the Item will be damaged every 5 seconds,\
+the damage is calculated as follows: `breakingCurseLevel * 2`
 ## Curse of Harming
 ### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
+Max level: 1\
+Enchantable items: Sword, Bow, Crossbow\
+Curse: true\
+Tradeable: true\
+Discoverable: true\
+Treasure: true\
+Golden book level: 2
 ### Usage
-
-# Vanilla Modifications
-## Punch Enchantment
+When a Entity is hit by an Item with this Enchantment,\
+the damage from the hit Entity is reflected back to the attacker.\
+The reflected damage is calculated as follows: `(amount / 2) * harmingCurseLevel`
+## Void Walker
 ### Properties
-Max level:
-Golden level: 
-Enchantable items: 
-Discoverable: 
-Tradeable: 
-Upgradeable: 
-
+Max level: 1\
+Enchantable items: Boots\
+Not compatible with: Depth Strider, Frost Walker\
+Tradeable: false\
+Discoverable: false\
+Treasure: true\
+Golden book level: 2
 ### Usage
-
-## Protection Enchantments
+If an Entity wears boots with this Enchantment, this Entity is be able to fly.\
+If a player is sneaking while flying the he will slowly float down.
+## Growth
 ### Properties
-
-
+Max level: 5\
+Enchantable items: Armor + Elytra + Elytra\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 6
 ### Usage
-
-## Quick Charge Enchantment
+When a Entity is wearing a Armor with this Enchantment,\
+the entities health will be increased by the sum enchantment levels of all armor pieces.
+## Blasting
 ### Properties
-
-
+Max level: 4\
+Enchantable items: Tools\
+Not compatible with: Silk Touch, Smelting\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 5
 ### Usage
-
-## Thorns Enchantment
+When a Block is destroyed by an Item with this Enchantment,\
+an explosion occurs at the position of the destroyed Block.\
+The strength of the explosion is calculated as follows:\
+`2 * (blastingLevel + 1)`
+## Thunderbolt
 ### Properties
-
-
+Max level: 1\
+Enchantable items: Sword\
+Not compatible with: Knockback, Fire Aspect, Frost Aspect, Poison Aspect\
+Tradeable: true\
+Discoverable: true\
+Treasure: true\
+Golden book level: 2
 ### Usage
-
-## Impaling Enchantment
+When an Entity is hit by an Item with this Enchantment,\
+a lightning strikes at the position of the Entity.
+## Void Protection
 ### Properties
-
-
+Max level: 4\
+Enchantable items: Chestplate, Elytra, Elytra Chestplate\
+Not compatible with: Fire Protection, Feather Falling, Blast Protection, Projectile Protection, Thorns\
+Tradeable: false\
+Discoverable: false\
+Treasure: true\
+Golden book level: 5
 ### Usage
+When a Entity is wearing an Elytra with this Enchantment\
+and the Entity takes void damage, the Damage will be reduced and calculated as follows:\
+`1 - (voidProtectionLevel * 0,2)`
+## Harvesting
+### Properties
+Max level: 5\
+Enchantable items: Axe\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 6
+### Usage
+When an Entity destroys a Log Block in a Tree by an Item with this Enchantment,\
+the tree will be automatically felled up to a specific height.\
+The felled height will be calculated as follows:\
+`harvestingLevel * 4 + (harvestingLevel / 2)`\
