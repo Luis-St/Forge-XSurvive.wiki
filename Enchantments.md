@@ -78,7 +78,7 @@ the Block drops it's furnace smelting result.
 ## Curse of Breaking
 ### Properties
 Max level: 1\
-Enchantable items: Sword, Shield, Bow, Crossbow, all Tools, all Armor pieces, Elytra, Elytra Chestplate\
+Enchantable items: Sword, Shield, Bow, Crossbow, all Tools, all Armor pieces\
 Curse: true\
 Tradeable: true\
 Discoverable: true\
@@ -117,7 +117,7 @@ If a player is sneaking while flying the he will slowly float down.
 ## Growth
 ### Properties
 Max level: 5\
-Enchantable items: all Armor pieces, Elytra Chestplate\
+Enchantable items: vanilla Armor pieces, Elytra Chestplate\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 6
@@ -180,16 +180,16 @@ The felled height will be calculated as follows:\
 Max level: 3
 ## Protection
 ### Modified Properties
-Enchantable items: all Armor pieces, Elytra, Elytra Chestplate
+Enchantable items: all Armor pieces
 ## Fire Protection
 ### Modified Properties
-Enchantable items: all Armor pieces, Elytra, Elytra Chestplate
+Enchantable items: all Armor pieces
 ## Blast Protection
 ### Modified Properties
-Enchantable items: all Armor pieces, Elytra, Elytra Chestplate
+Enchantable items: all Armor pieces
 ## Projectile Protection
 ### Modified Properties
-Enchantable items: all Armor pieces, Elytra, Elytra Chestplate
+Enchantable items: all Armor pieces
 ## Quick Charge
 ### Modified Properties
 Max level: 3
@@ -207,4 +207,4 @@ Enchantable items:
 ### Modified Usage
 When an Water Entity is hit by an Item with this Enchantment,\
 the damage will be multiplied by 2.5.\
-Water Entities: All fish types, Squid, Glow Squid, Guardian, Elder Guardian and Drowned and Turtle
+Water Entities: All fish types, Squid, Glow Squid, Guardian, Elder Guardian, Drowned and Turtle
