@@ -4,6 +4,7 @@
 # Nether
 
 # End
+## End Crystal
 
 # Bosses
 ## Elder Guardian
