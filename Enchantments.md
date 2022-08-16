@@ -53,8 +53,7 @@ the duration of the Effect is calculated as follows:\
 Max level: 4\
 Enchantable items: Sword, Bow, Crossbow, all Tools\
 Tradeable: true\
-Discoverable: true\
-Golden book level: 5
+Discoverable: true
 ### Usage
 When a Block is destroyed by an Item with this Enchantment,\
 the experience dropped by the Block will be modified as follows: \
@@ -70,8 +69,7 @@ Enchantable items: all Tools\
 Not compatible with: Silk Touch, Fortune, Blasting\
 Tradeable: false\
 Discoverable: true\
-Treasure: true\
-Golden book level: 2
+Treasure: true
 ### Usage
 When a Block is destroyed by an Item with this Enchantment,\
 the Block drops it's furnace smelting result.
@@ -82,8 +80,7 @@ Enchantable items: Sword, Shield, Bow, Crossbow, all Tools, all Armor pieces\
 Curse: true\
 Tradeable: true\
 Discoverable: true\
-Treasure: true\
-Golden book level: 2
+Treasure: true
 ### Usage
 If an Item has this Enchantment the Item will be damaged every 5 seconds,\
 the damage is calculated as follows:\
@@ -95,8 +92,7 @@ Enchantable items: Sword, Bow, Crossbow\
 Curse: true\
 Tradeable: true\
 Discoverable: true\
-Treasure: true\
-Golden book level: 2
+Treasure: true
 ### Usage
 When a Entity is hit by an Item with this Enchantment,\
 the damage from the hit Entity is reflected back to the attacker.\
@@ -109,8 +105,7 @@ Enchantable items: Boots\
 Not compatible with: Depth Strider, Frost Walker\
 Tradeable: false\
 Discoverable: false\
-Treasure: true\
-Golden book level: 2
+Treasure: true
 ### Usage
 If an Entity wears boots with this Enchantment, this Entity is be able to fly.\
 If a player is sneaking while flying the he will slowly float down.
@@ -144,8 +139,7 @@ Enchantable items: Sword\
 Not compatible with: Knockback, Fire Aspect, Frost Aspect, Poison Aspect\
 Tradeable: true\
 Discoverable: true\
-Treasure: true\
-Golden book level: 2
+Treasure: true
 ### Usage
 When an Entity is hit by an Item with this Enchantment,\
 a lightning strikes at the position of the Entity.
@@ -181,8 +175,7 @@ The felled height will be calculated as follows:\
 Max level: 1\
 Enchantable items: Hoe\
 Tradeable: true\
-Discoverable: true\
-Golden book level: 2
+Discoverable: true
 ### Usage
 When a Plant block is destroyed by an Item with this Enchantment,\
 at the position of the destroyed Block a Plant will be replanted with  the lowest age.\
