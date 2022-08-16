@@ -16,7 +16,7 @@ the Block's loot will be multiplied by the enchantment level.
 ### Properties
 Max level: 5\
 Enchantable items: Sword, Axe\
-Not compatible with: Sharpness, Smite, Bane of Arthropods\
+Not compatible with: Sharpness, Smite, Bane of Arthropods, Impaling\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 6
@@ -176,6 +176,19 @@ When an Entity destroys a Log Block in a Tree by an Item with this Enchantment,\
 the tree will be automatically felled up to a specific height.\
 The felled height will be calculated as follows:\
 `harvestingLevel * 4 + (harvestingLevel / 2)`
+## Replanting
+### Properties
+Max level: 1\
+Enchantable items: Hoe\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 2
+### Usage
+When a Plant block is destroyed by an Item with this Enchantment,\
+at the position of the destroyed Block a Plant will be replanted with  the lowest age.\
+The following Blocks are Plant blocks:\
+Wheat, Carrot, Potato, Beetroot, Sweet Berries, Cocoa Beans, Nether Wart, Sugar Cane,\
+Cactus, Bamboo, Pumpkin-, Melon- and Honey Melon stem
 # Vanilla Enchantment Modifications
 ## Punch
 ### Modified Properties
@@ -205,8 +218,9 @@ The damage is calculated as follows:\
 `(0.2 * pieceThornsLevel) * armorThornsLevel`
 ## Impaling
 ### Modified Properties
-Enchantable items:
+Enchantable items: Sword, Axe\
+Not compatible with: Sharpness, Smite, Bane of Arthropods, Ender Slayer
 ### Modified Usage
 When an Water Entity is hit by an Item with this Enchantment,\
 the damage will be multiplied by 2.5.\
-Water Entities: All fish types, Squid, Glow Squid, Guardian, Elder Guardian, Drowned and Turtle
+Water Entities: All Fish types, Squid, Glow Squid, Guardian, Elder Guardian, Drowned and Turtle
