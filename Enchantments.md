@@ -53,7 +53,8 @@ the duration of the Effect is calculated as follows:\
 Max level: 4\
 Enchantable items: Sword, Bow, Crossbow, all Tools\
 Tradeable: true\
-Discoverable: true
+Discoverable: true\
+Golden book level: 5
 ### Usage
 When a Block is destroyed by an Item with this Enchantment,\
 the experience dropped by the Block will be modified as follows: \
