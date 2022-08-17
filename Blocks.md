@@ -1,3 +1,4 @@
+# Blocks
 ## Smelting Furnace
 ### Properties
 Destroy time: 3.5\
