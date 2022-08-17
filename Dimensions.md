@@ -1,7 +1,7 @@
 # Overworld
-There are no changes yet.
+
 # Nether
-There are no changes yet.
+
 # End
 ## Dragon Fight
 Removed the End Stone from The End Biome.\
