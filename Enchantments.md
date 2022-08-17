@@ -1,4 +1,3 @@
-# Enchantments
 ## Multi Drop
 ### Properties
 Max level: 1\
@@ -16,7 +15,7 @@ the Block's loot will be multiplied by the enchantment level.
 ### Properties
 Max level: 5\
 Enchantable items: Sword, Axe\
-Not compatible with: Sharpness, Smite, Bane of Arthropods, Impaling\
+Not compatible with: Bane of Arthropods, Impaling, Sharpness, Smite\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 6
@@ -67,7 +66,7 @@ the experience dropped by the Entity will be modified as follows: \
 ### Properties
 Max level: 1\
 Enchantable items: all Tools\
-Not compatible with: Silk Touch, Fortune, Blasting\
+Not compatible with: Fortune, Silk Touch, Blasting\
 Tradeable: false\
 Discoverable: true\
 Treasure: true
@@ -137,7 +136,7 @@ The strength of the explosion is calculated as follows:\
 ### Properties
 Max level: 1\
 Enchantable items: Sword\
-Not compatible with: Knockback, Fire Aspect, Frost Aspect, Poison Aspect\
+Not compatible with: Fire Aspect, Knockback, Frost Aspect, Poison Aspect\
 Tradeable: true\
 Discoverable: true\
 Treasure: true
@@ -148,7 +147,7 @@ a lightning strikes at the position of the Entity.
 ### Properties
 Max level: 4\
 Enchantable items: Chestplate, Elytra, Elytra Chestplate\
-Not compatible with: Fire Protection, Feather Falling, Blast Protection, Projectile Protection, Thorns\
+Not compatible with: Blast Protection, Feather Falling, Fire Protection, Projectile Protection, Thorns\
 Tradeable: false\
 Discoverable: false\
 Treasure: true\
@@ -213,7 +212,7 @@ The damage is calculated as follows:\
 ## Impaling
 ### Modified Properties
 Enchantable items: Sword, Axe\
-Not compatible with: Sharpness, Smite, Bane of Arthropods, Ender Slayer
+Not compatible with: Bane of Arthropods, Sharpness, Smite, Ender Slayer
 ### Modified Usage
 When an Water Entity is hit by an Item with this Enchantment,\
 the damage will be multiplied by 2.5.\
