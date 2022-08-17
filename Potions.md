@@ -1,4 +1,3 @@
-# Potions
 ## Frost Potion
 ### Frost Potion
 Brewable in the vanilla Brewing Stand by using a snowball as input.
