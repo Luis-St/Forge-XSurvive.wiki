@@ -1,3 +1,4 @@
+# Effects
 ## Frost Effect
 ### Applied on Player
 When this effect is applied to the player, it is slowed by 30% per potion level.\
