@@ -6,9 +6,7 @@ Enchantable items: all Tools\
 Tradeable: false\
 Discoverable: false\
 Treasure: true\
-Golden book level: 2\
-Upgradeable: true\
-Upgrade level: 1
+Golden book level: 2
 ### Usage
 When a Block is destroyed by an Item with this Enchantment,\
 the Block's loot will be multiplied by the enchantment level.
@@ -183,6 +181,29 @@ at the position of the destroyed Block a Plant will be replanted with  the lowes
 The following Blocks are Plant blocks:\
 Wheat, Carrot, Potato, Beetroot, Sweet Berries, Cocoa Beans, Nether Wart, Sugar Cane,\
 Cactus, Bamboo, Pumpkin-, Melon- and Honey Melon stem
+## Aspect of The End
+### Properties
+Max level: 4\
+Enchantable items: Sword\
+Tradeable: false\
+Discoverable: false\
+Treasure: true\
+Golden book level: 5\
+Upgradeable: true\
+Upgrade level: 4
+### Usage
+When a Block is destroyed by an Item with this Enchantment,\
+the Block's loot will be multiplied by the enchantment level.
+## Explosion
+### Properties
+Max level: 4\
+Enchantable items: Bow\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 5
+### Usage
+When a this Enchantment is applied on a Bow,\
+the shooten arrow will explode when the arrow hits a Block
 # Vanilla Enchantment Modifications
 ## Punch
 ### Modified Properties
