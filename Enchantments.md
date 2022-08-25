@@ -194,7 +194,8 @@ Upgrade level: 4
 When a Item with this Enchantment is right clicked,\
 the Player will be teleported in it's looking direction.\
 After the teleport all Items with this Enchantment have a 1 second cooldown.\
-The teleport distance is calculated as follows:
+The teleport distance is calculated as follows:\
+`6.0 * aspectOfTheEndLevel`
 ## Explosion
 ### Properties
 Max level: 4\
