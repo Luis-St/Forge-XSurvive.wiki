@@ -64,7 +64,7 @@ the experience dropped by the Entity will be modified as follows: \
 ## Smelting
 ### Properties
 Max level: 1\
-Enchantable items: all Tools\
+Enchantable items:\
 Not compatible with: Fortune, Silk Touch, Blasting\
 Tradeable: false\
 Discoverable: true\
@@ -75,7 +75,7 @@ the Block drops it's furnace smelting result.
 ## Curse of Breaking
 ### Properties
 Max level: 1\
-Enchantable items: Sword, Shield, Bow, Crossbow, all Tools, all Armor pieces\
+Enchantable items: Sword, Shield, Bow, Crossbow, all Tools, vanilla Armor pieces\
 Curse: true\
 Tradeable: true\
 Discoverable: true\
@@ -111,7 +111,7 @@ If a player is sneaking while flying the he will slowly float down.
 ## Growth
 ### Properties
 Max level: 5\
-Enchantable items: vanilla Armor pieces, Elytra Chestplate\
+Enchantable items: vanilla Armor pieces\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 6
@@ -134,18 +134,17 @@ The strength of the explosion is calculated as follows:\
 ## Thunderbolt
 ### Properties
 Max level: 1\
-Enchantable items: Sword\
+Enchantable items:\
 Not compatible with: Fire Aspect, Knockback, Frost Aspect, Poison Aspect\
 Tradeable: true\
-Discoverable: true\
-Treasure: true
+Discoverable: true
 ### Usage
 When an Entity is hit by an Item with this Enchantment,\
 a lightning strikes at the position of the Entity.
 ## Void Protection
 ### Properties
 Max level: 4\
-Enchantable items: Chestplate, Elytra, Elytra Chestplate\
+Enchantable items:\
 Not compatible with: Blast Protection, Feather Falling, Fire Protection, Projectile Protection, Thorns\
 Tradeable: false\
 Discoverable: false\
@@ -192,8 +191,10 @@ Golden book level: 5\
 Upgradeable: true\
 Upgrade level: 4
 ### Usage
-When a Block is destroyed by an Item with this Enchantment,\
-the Block's loot will be multiplied by the enchantment level.
+When a Item with this Enchantment is right clicked,\
+the Player will be teleported in it's looking direction.\
+After the teleport all Items with this Enchantment have a 1 second cooldown.\
+The teleport distance is calculated as follows:
 ## Explosion
 ### Properties
 Max level: 4\
@@ -204,22 +205,35 @@ Golden book level: 5
 ### Usage
 When a this Enchantment is applied on a Bow,\
 the shooten arrow will explode when the arrow hits a Block
+## Reaching
+### Properties
+Max level: 3\
+Enchantable items: Sword, all Tools\
+Tradeable: false\
+Discoverable: false\
+Treasure: true\
+Golden book level: 4\
+Upgradeable: true\
+Upgrade level: 3
+### Usage
+When a this Enchantment is applied on a Sword or a Tool,\
+the reach and attack range will be increased by a half Block per level
 # Vanilla Enchantment Modifications
 ## Punch
 ### Modified Properties
 Max level: 3
 ## Protection
 ### Modified Properties
-Enchantable items: all Armor pieces
+Enchantable items: vanilla Armor pieces
 ## Fire Protection
 ### Modified Properties
-Enchantable items: all Armor pieces
+Enchantable items: vanilla Armor pieces
 ## Blast Protection
 ### Modified Properties
-Enchantable items: all Armor pieces
+Enchantable items: vanilla Armor pieces
 ## Projectile Protection
 ### Modified Properties
-Enchantable items: all Armor pieces
+Enchantable items: vanilla Armor pieces
 ## Quick Charge
 ### Modified Properties
 Max level: 3
