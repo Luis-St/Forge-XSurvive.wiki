@@ -77,6 +77,7 @@ Increased damage range to 24 blocks in each direction, and it is based on number
 |:---------:|:----:|
 |  30 - 41  |  4   |
 |    >41    |  8   |
+
 Doubled the range in which players get the conduit effect.\
 Using the conduit with the maximum block count of 42 will also double the duration of the effect.
 ### Enchantment compatibility
@@ -122,6 +123,7 @@ Quintupled the amount of XP required for a villager to reach the next level.
 |Journeyman|  70  | 350  |
 |  Expert  | 150  | 750  |
 |  Master  | 250  |1.250 |
+
 ### End crystal
 End crystals have been made invulnerable to indirect damage and any type of projectile.
 ### Ender dragon
@@ -146,6 +148,7 @@ The duration and the amplifier of the wither effect caused by the wither skull i
 |   Easy   |10 seconds|    0    |
 |  Normal  |25 seconds|    1    |
 |   Hard   |40 seconds|    2    |
+
 ### Zombie villager
 The convention from a zombie villager to a villager requires an enchanted golden apple instead of a normal golden apple.
 ### Shulker box
@@ -164,6 +167,7 @@ Increased the number of phantom spawn in each difficulty.
 |   Easy   |  1 - 3   |  2 - 5   |
 |  Normal  |  1 - 4   |  2 - 6   |
 |   Hard   |  1 - 5   |  2 - 7   |
+
 ### Raid
 Increased spawn rate of all raiders.
 ### Wither spawn
