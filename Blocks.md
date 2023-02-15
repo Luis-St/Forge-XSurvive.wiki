@@ -1,5 +1,5 @@
 # Blocks
-## Smelting Furnace
+## Xsurvive:smelting_furnace
 ### Properties
 Destroy time: 3.5\
 Explosion resistance: 3.5\
@@ -9,8 +9,8 @@ Requires correct tool for drops: true\
 Motion blocking: true\
 Piston push reaction: Normal
 ### Usage
-The Smelting Furnace works similar to the vanilla Blast Furnace or the Smoker.\
-The Smelting Furnace provides faster recipes for the following Blocks:
+The smelting furnace works similarly to the vanilla blast furnace or the smoker.\
+The furnace provides faster recipes for the following blocks:
 - Stone
 - Smooth Quartz
 - Green Glazed Terracotta
@@ -50,7 +50,7 @@ The Smelting Furnace provides faster recipes for the following Blocks:
 - Coal
 - Smooth Stone
 
-## Honey Melon
+## Xsurvive:honey_melon
 ### Properties
 Destroy time: 1.0\
 Explosion resistance: 1.0\
