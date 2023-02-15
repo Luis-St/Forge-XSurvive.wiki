@@ -1,22 +1,21 @@
 # Potions
 ## Frost Potion
 ### Frost Potion
-Brewable in the vanilla Brewing Stand by using a snowball as input.
 ### Long Frost Potion
-Brewable in the vanilla Brewing Stand by extending the Frost Potion with Redstone Dust.
+Brewable in the vanilla brew stand by adding redstone dust to the frost potion.
 ### Strong Frost Potion
-Brewable in the Vanilla Brewing Stand by amplifying the Frost Potion with Glowstone Dust.
+Brewable in the vanilla brew stand by adding glowstone dust to the frost potion with.
 ## Wither Potion
 ### Wither Potion
-Brewable in the vanilla Brewing Stand by using a wither rose as input.
+Brewable in the vanilla brew stand using a wither rose as an input.
 ### Long Wither Potion
-Brewable in the vanilla Brewing Stand by extending the Wither Potion with Redstone Dust.
+Brewable in the vanilla brew stand by adding redstone dust to the wither potion.
 ### Strong Wither Potion
-Brewable in the Vanilla Brewing Stand by amplifying the Wither Potion with Glowstone Dust.
+Brewable in the vanilla brew stand by adding redstone dust to the wither potion.
 ## Haste Potion
 ### Haste Potion
-Brewable in the vanilla Brewing Stand by using a iron pickaxe as input.
+Brewable in the vanilla brew stand using an iron pickaxe as an input.
 ### Long Haste Potion
-Brewable in the vanilla Brewing Stand by extending the Haste Potion with Redstone Dust.
+Brewable in the vanilla brew stand by adding redstone dust to the haste potion.
 ### Strong Haste Potion
-Brewable in the Vanilla Brewing Stand by amplifying the Haste Potion with Glowstone Dust.
+Brewable in the vanilla brew stand by adding redstone dust to the haste potion.
