@@ -8,32 +8,32 @@ Discoverable: false\
 Treasure: true\
 Golden book level: 2
 ### Usage
-When a Block is destroyed by an Item with this Enchantment,\
-the Block's loot will be multiplied by the enchantment level.
+When a block is destroyed by an item with this enchantment, the loot from the block is multiplied by the level of the enchantment.
 ## Ender Slayer
 ### Properties
 Max level: 5\
 Enchantable items: Sword, Axe\
-Not compatible with: Bane of Arthropods, Impaling, Sharpness, Smite\
+Not compatible with: Bane of arthropods, Impaling, Sharpness, Smite\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 6
 ### Usage
-When an End Entity is hit by an Item with this Enchantment,\
-the damage will be multiplied by 2.5.\
-End Entities: Ender Man, Endermite and Shulker
+When a entity is hit by an item with this enchantment, the damage is multiplied by 2.5.\
+End Entities: , Endermite and Shulker
+- Ender man
+- Endermite
+
 ## Frost Aspect
 ### Properties
 Max level: 2\
 Enchantable items: Sword\
-Not compatible with: Fire Aspect, Thunderbolt\
+Not compatible with: Fire aspect, Thunderbolt\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 3
 ### Usage
-When an Entity is hit by an Item with this Enchantment, the hit Entity gets the Forst Effect,\
-the duration of the Effect is calculated as follows:\
-`100 * frostAspectLevel`
+When an entity is struck by an item with this enchantment, the struck entity gains the frost effect, the duration of the effect calculated as follows:\
+`100 * FrostAspectLevel`
 ## Poison Aspect
 ### Properties
 Max level: 2\
@@ -43,9 +43,8 @@ Tradeable: true\
 Discoverable: true\
 Golden book level: 3
 ### Usage
-When an Entity is hit by an Item with this Enchantment, the hit Entity gets the Potion Effect,\
-the duration of the Effect is calculated as follows:\
-`100 * poisonAspectLevel`
+When an entity is struck by an item with this enchantment, the struck entity receives the potion effect, with the duration of the effect calculated as follows:\
+`100 * PoisonAspectLevel`
 ## Experience
 ### Properties
 Max level: 4\
@@ -54,36 +53,33 @@ Tradeable: true\
 Discoverable: true\
 Golden book level: 5
 ### Usage
-When a Block is destroyed by an Item with this Enchantment,\
-the experience dropped by the Block will be modified as follows: \
-`(experience * ((experienceLevel + 1) * ((experienceLevel * 2) + fortuneLevel))) * (multiDropLevel + 1)`\
+When a block is destroyed by an item with this enchantment, the experience dropped by the block is modified as follows:\
+`(Experience * ((ExperienceLevel + 1) * ((ExperienceLevel * 2) + FortuneLevel))) * (MultiDropLevel + 1)`\
 \
-When an Entity is killed by an Item with this Enchantment,\
-the experience dropped by the Entity will be modified as follows: \
-`experience * ((experienceLevel + 1) * ((experienceLevel * 2) + lootingLevel))`
+When an entity is killed by an item with this enchantment, the experience dropped by the entity is modified as follows:\
+`Experience * ((ExperienceLevel + 1) * ((ExperienceLevel * 2) + LootingLevel))`
 ## Smelting
 ### Properties
 Max level: 1\
 Enchantable items:\
-Not compatible with: Fortune, Silk Touch, Blasting\
+Not compatible with: Fortune, Silk touch, Blasting\
 Tradeable: false\
 Discoverable: true\
 Treasure: true
 ### Usage
-When a Block is destroyed by an Item with this Enchantment,\
-the Block drops it's furnace smelting result.
+When a block is destroyed by an item with this enchantment, the block drops it's furnace smelting result.
 ## Curse of Breaking
 ### Properties
 Max level: 1\
-Enchantable items: Sword, Shield, Bow, Crossbow, all Tools, vanilla Armor pieces\
+Enchantable items: Sword, Shield, Bow, Crossbow, all Tools, all Armor pieces\
 Curse: true\
 Tradeable: true\
 Discoverable: true\
 Treasure: true
 ### Usage
-If an Item has this Enchantment the Item will be damaged every 5 seconds,\
-the damage is calculated as follows:\
-`breakingCurseLevel * 2`
+When an item has this enchantment, it will take damage every 5 seconds.\
+The damage is calculated as follows:\
+`BreakingCurseLevel * 2`
 ## Curse of Harming
 ### Properties
 Max level: 1\
@@ -93,59 +89,46 @@ Tradeable: true\
 Discoverable: true\
 Treasure: true
 ### Usage
-When a Entity is hit by an Item with this Enchantment,\
-the damage from the hit Entity is reflected back to the attacker.\
-The reflected damage is calculated as follows:\
-`(amount / 2) * harmingCurseLevel`
+When an entity is hit by an item with this enchantment, the damage is reflected back to the attacking entity.\
+Reflected damage is calculated as follows:\
+`(Amount / 2) * HarmingCurseLevel`
 ## Void Walker
 ### Properties
 Max level: 1\
 Enchantable items: Boots\
-Not compatible with: Depth Strider, Frost Walker\
+Not compatible with: Depth strider, Frost walker\
 Tradeable: false\
 Discoverable: false\
 Treasure: true
 ### Usage
-If an Entity wears boots with this Enchantment, this Entity is be able to fly.\
-If a player is sneaking while flying the he will slowly float down.
-## Growth
-### Properties
-Max level: 5\
-Enchantable items: vanilla Armor pieces\
-Tradeable: true\
-Discoverable: true\
-Golden book level: 6
-### Usage
-When a Entity is wearing a Armor with this Enchantment,\
-the entities health will be increased by the sum enchantment levels of all armor pieces.
+If a entity wears boots with this enchantment, that entity can fly.\
+If a player is sneaking while flying, they will slowly float down.
 ## Blasting
 ### Properties
 Max level: 4\
 Enchantable items: all Tools\
-Not compatible with: Silk Touch, Smelting\
+Not compatible with: Silk touch, Smelting\
 Tradeable: true\
 Discoverable: true\
 Golden book level: 5
 ### Usage
-When a Block is destroyed by an Item with this Enchantment,\
-an explosion occurs at the position of the destroyed Block.\
+When a block is destroyed by an item with this enchantment, an explosion occurs at the location of the destroyed block.\
 The strength of the explosion is calculated as follows:\
-`2 * (blastingLevel + 1)`
+`2 * (BlastingLevel + 1)`
 ## Thunderbolt
 ### Properties
 Max level: 1\
 Enchantable items:\
-Not compatible with: Fire Aspect, Knockback, Frost Aspect, Poison Aspect\
+Not compatible with: Fire aspect, Knockback, Frost aspect, Poison aspect\
 Tradeable: true\
 Discoverable: true
 ### Usage
-When an Entity is hit by an Item with this Enchantment,\
-a lightning strikes at the position of the Entity.
+When an entity is hit by an item with this enchantment, a bolt of lightning strikes the entity's location.
 ## Void Protection
 ### Properties
 Max level: 4\
-Enchantable items:\
-Not compatible with: Blast Protection, Feather Falling, Fire Protection, Projectile Protection, Thorns\
+Enchantable items: Chestplate, Elytra, Elytra Chestplate\
+Not compatible with: Blast protection, Feather falling, Fire protection, Projectile protection, Thorns\
 Tradeable: false\
 Discoverable: false\
 Treasure: true\
@@ -153,9 +136,9 @@ Golden book level: 5\
 Upgradeable: true\
 Upgrade level: 4
 ### Usage
-When a Entity is wearing an Elytra with this Enchantment\
-and the Entity takes void damage, the Damage will be reduced and calculated as follows:\
-`1 - (voidProtectionLevel * 0,2)`
+If a entity wears an elytra with this enchantment and it takes void damage, the damage is reduced.\
+Damage reduction is calculated as follows:\
+`1 - (VoidProtectionLevel * 0,2)`
 ## Harvesting
 ### Properties
 Max level: 5\
@@ -164,10 +147,9 @@ Tradeable: true\
 Discoverable: true\
 Golden book level: 6
 ### Usage
-When an Entity destroys a Log Block in a Tree by an Item with this Enchantment,\
-the tree will be automatically felled up to a specific height.\
-The felled height will be calculated as follows:\
-`harvestingLevel * 4 + (harvestingLevel / 2)`
+When a entity destroys a block of wood in a tree with an item with this enchantment, the tree is automatically cut down to a certain height.\
+The felled height is calculated as follows:\
+`HarvestingLevel * 4 + (HarvestingLevel / 2)`
 ## Replanting
 ### Properties
 Max level: 1\
@@ -175,11 +157,22 @@ Enchantable items: Hoe\
 Tradeable: true\
 Discoverable: true
 ### Usage
-When a Plant block is destroyed by an Item with this Enchantment,\
-at the position of the destroyed Block a Plant will be replanted with  the lowest age.\
-The following Blocks are Plant blocks:\
-Wheat, Carrot, Potato, Beetroot, Sweet Berries, Cocoa Beans, Nether Wart, Sugar Cane,\
-Cactus, Bamboo, Pumpkin-, Melon- and Honey Melon stem
+When a plant block is destroyed by an item with this enchantment, a plant of the lowest age is replanted in the place of the destroyed block.\
+The following blocks are plant blocks:
+- Wheat
+- Carrot
+- Potato
+- Beetroot
+- Sweet berries
+- Cocoa beans
+- Nether wart
+- Sugar cane
+- Cactus
+- Bamboo
+- Pumpkin stem
+- Melon stem
+- Honey melon stem
+
 ## Aspect of The End
 ### Properties
 Max level: 4\
@@ -191,11 +184,10 @@ Golden book level: 5\
 Upgradeable: true\
 Upgrade level: 4
 ### Usage
-When a Item with this Enchantment is right clicked,\
-the Player will be teleported in it's looking direction.\
-After the teleport all Items with this Enchantment have a 1 second cooldown.\
+When an item with this enchantment is right-clicked, the player is teleported in the direction they're looking.\
+After the teleport, all items with this enchantment have a 1 second cooldown.\
 The teleport distance is calculated as follows:\
-`6.0 * aspectOfTheEndLevel`
+`6.0 * AspectOfTheEndLevel`
 ## Explosion
 ### Properties
 Max level: 4\
@@ -204,8 +196,7 @@ Tradeable: true\
 Discoverable: true\
 Golden book level: 5
 ### Usage
-When a this Enchantment is applied on a Bow,\
-the shooten arrow will explode when the arrow hits a Block
+When applied to a bow, this enchantment causes the arrow to explode when it hits a block.
 ## Reaching
 ### Properties
 Max level: 3\
@@ -217,40 +208,13 @@ Golden book level: 4\
 Upgradeable: true\
 Upgrade level: 3
 ### Usage
-When a this Enchantment is applied on a Sword or a Tool,\
-the reach and attack range will be increased by a half Block per level
-# Vanilla Enchantment Modifications
-## Punch
-### Modified Properties
-Max level: 3
-## Protection
-### Modified Properties
-Enchantable items: vanilla Armor pieces
-## Fire Protection
-### Modified Properties
-Enchantable items: vanilla Armor pieces
-## Blast Protection
-### Modified Properties
-Enchantable items: vanilla Armor pieces
-## Projectile Protection
-### Modified Properties
-Enchantable items: vanilla Armor pieces
-## Quick Charge
-### Modified Properties
-Max level: 3
-## Thorns
-### Modified Properties
-Max level: 4
-### Modified Usage
-The damage of the Thorns Enchantment is increased,\
-the damage is now calculated based on all armor pieces with the Thorns Enchantment.\
-The damage is calculated as follows:\
-`(0.2 * pieceThornsLevel) * armorThornsLevel`
-## Impaling
-### Modified Properties
-Enchantable items: Sword, Axe\
-Not compatible with: Bane of Arthropods, Sharpness, Smite, Ender Slayer
-### Modified Usage
-When an Water Entity is hit by an Item with this Enchantment,\
-the damage will be multiplied by 2.5.\
-Water Entities: All Fish types, Squid, Glow Squid, Guardian, Elder Guardian, Drowned and Turtle
+When applied to a sword or tool, this Enchantment increases the range by half a block per level.
+## Growth
+### Properties
+Max level: 5\
+Enchantable items: vanilla Armor pieces, Elytra Chestplate\
+Tradeable: true\
+Discoverable: true\
+Golden book level: 6
+### Usage
+When a entity wears armor with this enchantment, the entities health is increased by the sum of the enchantment levels of all armor items.
