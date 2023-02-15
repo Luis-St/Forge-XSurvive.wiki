@@ -1,3 +1,0 @@
-# Professions
-
-# Trades
