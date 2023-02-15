@@ -1,0 +1,8 @@
+### [Blocks](https://github.com/Luis-St/Forge-XSurvive/wiki/Blocks)
+### [Commands](https://github.com/Luis-St/Forge-XSurvive/wiki/Commands)
+### [Effects](https://github.com/Luis-St/Forge-XSurvive/wiki/Effects)
+### [Enchantments](https://github.com/Luis-St/Forge-XSurvive/wiki/Enchantments)
+### [Items](https://github.com/Luis-St/Forge-XSurvive/wiki/Items)
+### [Potions](https://github.com/Luis-St/Forge-XSurvive/wiki/Potions)
+### [Vanilla modifications](https://github.com/Luis-St/Forge-XSurvive/wiki/Vanilla-modifications)
+### [Villager trades](https://github.com/Luis-St/Forge-XSurvive/wiki/Villager-trades)
