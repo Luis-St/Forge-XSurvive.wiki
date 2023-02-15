@@ -5,16 +5,16 @@ Rarity: Rare\
 Max stack size: 1
 ### Usage
 Add enchantment:\
-The Golden Book can be used to add the Enchantment for a cost of 10 xp to the Item in the Anvil.\
-Note: This is not recommend use case\
+The golden book can be used to add the enchantment to the item in the anvil for 10 xp.\
+Note: This is not a recommended use case.\
 \
-Increase enchantment level:\
-The Golden Book can be used to increase the Enchantment level on the Item for a cost of 10 xp in the Anvil.\
-Note: This can be helpful for very rare enchantments but this is still not recommend use case\
+Increase/upgrade enchantment level:\
+The golden book can be used to increase the enchanting level of an item for 10 xp in the anvil.\
+Note: This can be helpful for very rare enchantments.\
 \
 Increase max enchantment level:\
-The Golden Book can be used to increase the max Enchantment level on a Item.\
-Apply the Golden Book in the Anvil to an Item which has the max vanilla Enchantment level.
+The golden book can be used to increase the maximum enchanting level of an enchantment.\
+Use the golden book in the anvil on an item with the maximum vanilla enchantment level.
 ## White Rune
 ### Properties
 Rarity: Common\
@@ -122,13 +122,13 @@ The Rainbow Rune can be used to change the glint color of an enchanted item to r
 Rarity: Common\
 Max stack size: 64
 ### Usage
-Can be used to plant the Honey Melon on Farmland.\
-Can be craft from Honey Melon Slices.
+Can be used to plant the honey melon on farmland.\
+Can be craft from honey melon slices.
 ## Honey Melon Slice
 ### Properties
 Rarity: Common\
 Max stack size: 64
-### Food Properties
+### Food properties
 Nutrition: 4\
 Saturation modifier: 0.7\
 Eat duration: 32
@@ -136,29 +136,29 @@ Eat duration: 32
 ### Properties
 Rarity: Rare\
 Max stack size: 64
-### Food Properties
+### Food properties
 Nutrition: 8\
 Saturation modifier: 1.2\
 Eat duration: 32\
 Always edible: true
-### Food Effects
+### Food effects
 - Effect `Resistance` with duration 3000 and amplifier 0 has apply chance of 100%
 - Effect `Fire Resistance` with duration 3000 and amplifier 0 has apply chance of 100%
 - Effect `Absorption` with duration 1200 and amplifier 1 has apply chance of 100%
 - Effect `Haste` with duration 1200 and amplifier 0 has apply chance of 100%
 
 ### Usage
-Rarer variant of the vanilla Golden Apple with stronger Effects.
+Rarer variety of the vanilla golden apple with stronger effects.
 ## Enchanted Diamond Apple
 ### Properties
 Rarity: Epic\
 Max stack size: 64
-### Food Properties
+### Food properties
 Nutrition: 10\
 Saturation modifier: 1.2\
 Eat duration: 32\
 Always edible: true
-### Food Effects
+### Food effects
 - Effect `Regeneration` with duration 800 and amplifier 1 has apply chance of 100%
 - Effect `Resistance` with duration 12000 and amplifier 1 has apply chance of 100%
 - Effect `Fire Resistance` with duration 12000 and amplifier 0 has apply chance of 100%
@@ -167,10 +167,4 @@ Always edible: true
 - Effect `Haste` with duration 2400 and amplifier 1 has apply chance of 100%
 
 ### Usage
-Rarer variant of the vanilla Enchanted Golden Apple with stronger Effects.
-# Vanilla Item Modifications
-## Shulker Box
-### Modifications
-Shulker Boxes can contains a Shulker Boxes.\
-\
-The Shulker Box Tooltip shows the full content of the Shulker Box Inventory. 
+Rarer variant of the vanilla enchanted golden apple with stronger effects.
