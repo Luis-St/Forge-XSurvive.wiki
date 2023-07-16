@@ -24,9 +24,6 @@ The time is based on the difficulty:
 - Normal: 8 - 12 minecraft days
 - Hard: 9 - 13 minecraft days
 
-### Armor items
-Right-clicking an armor item while wearing an armor item in the corresponding slot will swap the items.\
-Note that this feature will be removed in 1.20, as it will be added by minecraft.
 ### Ender chest
 The number of slots in the ender chest has been increased from 27 to 54.
 ### Entities
