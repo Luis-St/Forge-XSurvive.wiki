@@ -1,5 +1,5 @@
 # Blocks
-## Xsurvive:smelting_furnace
+## Smelting furnace
 ### Properties
 Destroy time: 3.5\
 Explosion resistance: 3.5\
@@ -50,7 +50,7 @@ The furnace provides faster recipes for the following blocks:
 - Coal
 - Smooth Stone
 
-## Xsurvive:honey_melon
+## Honey melon
 ### Properties
 Destroy time: 1.0\
 Explosion resistance: 1.0\
